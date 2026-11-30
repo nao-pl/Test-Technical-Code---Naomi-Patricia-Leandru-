@@ -1,0 +1,23 @@
+{
+  "name": "test-technical-code---naomi-patricia-leandru-",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nao-pl/Test-Technical-Code---Naomi-Patricia-Leandru-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nao-pl/Test-Technical-Code---Naomi-Patricia-Leandru-/issues"
+  },
+  "homepage": "https://github.com/nao-pl/Test-Technical-Code---Naomi-Patricia-Leandru-#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
