@@ -6,6 +6,8 @@ const PORT = 3000
 
 app.use(express.json());
 
+app.use(express.static(path.join(__dirname, "public")));
+
 app.post("/api/generate", (req, res) => {
     const {number, type} = req.body;
 
@@ -17,10 +19,8 @@ app.post("/api/generate", (req, res) => {
     });
 });
 
-app.use(express.static(path.join(__dirname, "public")));
-
 app.listen(PORT, () =>{
-    console.log('Server running at http://localhost:$(PORT)');
+    console.log('Server running at http://localhost:3000');
 })
 
 function validateNumber(number){
