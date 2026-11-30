@@ -8,7 +8,7 @@ buttons.forEach(button =>{
         const number = Number(value);
         const type = button.dataset.type;
 
-        if(value === "" || !Number.IsSadeInteger(number) || number < 0){
+        if(value === "" || !Number.isSafeInteger(number) || number < 0){
             result.textContent = "Please enter a valid non-negfative number";
             return;
         }
@@ -16,7 +16,7 @@ buttons.forEach(button =>{
 
         try{
             const response = await fetch("/api/generate",{
-                method: postMessage,
+                method: "POST",
 
                 header:{
                     "Content-Type": "application/json"
@@ -27,7 +27,11 @@ buttons.forEach(button =>{
                     type: type
                 })
             });
-            const data = await response.json();
+            const test = await response.json();
+
+            console.log("Server response:", text);
+
+            result.textContent = text;
 
             if(!response.ok){
                 throw new Error(data.message);
